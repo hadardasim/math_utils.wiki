@@ -1,6 +1,8 @@
-
+example of clamped 2D spline.
+Using uniform knots + duplication of end points
 [[images/spline2d.png]]
 
+using the same control points to generate 5 clamped curves
 [[images/splines_1d.png]]
 
 first derivatives for all of the above splines
