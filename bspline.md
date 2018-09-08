@@ -1,1 +1,15 @@
+
 [[images/spline2d.png]]
+
+[[images/splines_1d.png]]
+
+first derivatives for all of the above splines
+[[images/splines_1d_nu1.png]]
+
+Taking the k=3 spline
+[[images/spline1d_nu_0_1_2.png]]
+
+p.s.
+Thanks to MIKE HADLOW
+http://mikehadlow.blogspot.com/2014/03/how-to-add-images-to-github-wiki.html
+
