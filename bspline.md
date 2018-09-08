@@ -5,7 +5,8 @@ Using uniform knots + duplication of end points
 using the same control points to generate 5 clamped curves
 [[images/splines_1d.png]]
 
-first derivatives for all of the above splines
+first derivatives for all of the above splines.
+Note the derivatives are calculated analytically by the spline class.
 [[images/splines_1d_nu1.png]]
 
 Taking the k=3 spline
